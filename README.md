@@ -1,72 +1,82 @@
-# Hi, I'm Maryam Rezaiee 👋
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Hello, I'm Maryam Rezaiee
 
-### Aspiring Software Developer | Learning • Building • Growing
+### `ASPIRING SOFTWARE DEVELOPER`
 
-Welcome to my GitHub profile!
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Learning+%E2%80%A2+Building+%E2%80%A2+Growing;Turning+Ideas+Into+Projects;Exploring+The+World+Of+Code" />
+</p>
 
-I'm a student and aspiring software developer interested in building useful applications, exploring new technologies, and improving my programming skills through practical projects.
-
----
-
-## 💜 About Me
-
-- 🌱 Currently improving my programming skills.
-- 💻 Interested in Web Development and Application Development.
-- 🧩 I enjoy solving problems and exploring new ideas.
-- 🚀 I believe in learning by building real projects.
-- 🎯 My goal is to become a professional software developer.
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-22D3EE?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-22D3EE?style=for-the-badge&labelColor=0D1117" />
+</p>
 
 ---
 
-## 🛠️ Technologies & Tools
+## ◈ ABOUT ME
 
-**Currently working with:**
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
+I'm a student and aspiring software developer passionate about technology, programming, and creating useful applications.
 
-**Exploring and learning:**
-- TypeScript
-- React
-- Next.js
-- PHP
-- Laravel
-- Flutter
-- Dart
-- Tailwind CSS
+- Currently improving my development skills.
+- Interested in Web and Application Development.
+- Enjoy learning through practical projects.
+- Focused on writing clean and understandable code.
+- Working toward becoming a professional developer.
 
 ---
 
-## 📂 My Projects
+## ◈ TECHNOLOGIES
+
+**Currently learning and practicing**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+</p>
+
+**Exploring next**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,php,laravel,dart,flutter" />
+</p>
+
+---
+
+## ◈ FEATURED PROJECTS
 
 | Project | Description |
 |---|---|
-| [My Developer Journey](https://github.com/maryam-rz/my-developer-journey) | My programming learning journey |
+| [My Developer Journey](https://github.com/maryam-rz/my-developer-journey) | My learning journey |
 | [HTML Learning Hub](https://github.com/maryam-rz/html-learning-hub) | HTML lessons and practice |
-| [ProStore Frontend](https://github.com/maryam-rz/ProStore_Frontend) | E-commerce frontend project |
-
-More projects coming soon!
+| [ProStore Frontend](https://github.com/maryam-rz/ProStore_Frontend) | E-commerce frontend |
 
 ---
 
-## 🎯 My Goals
+## ◈ CURRENT GOALS
 
-- Build practical and meaningful projects.
-- Improve my problem-solving skills.
-- Learn modern development technologies.
-- Write clean and maintainable code.
+- Build meaningful applications.
+- Improve problem-solving skills.
+- Explore modern development tools.
+- Create a strong project portfolio.
 - Contribute to open-source projects.
-- Grow as a professional developer.
 
 ---
 
-## 📈 My Developer Philosophy
+## ◈ GITHUB STATISTICS
 
-> Learn consistently. Build creatively. Improve continuously.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=maryam-rz&theme=transparent&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" />
+</p>
 
 ---
 
-### Thanks for visiting my profile! 💜
+<p align="center">
+  <b>LEARN CONSISTENTLY. BUILD CREATIVELY. GROW CONTINUOUSLY.</b>
+</p>
 
-**Learning today, building tomorrow.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Designed%20with-Cyan%20%26%20Dark-22D3EE?style=flat-square&labelColor=0D1117" />
+</p>
