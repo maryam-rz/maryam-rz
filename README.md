@@ -1,102 +1,120 @@
-<!-- ✦ MARYAM'S DEVELOPER SPACE ✦ -->
+# Maryam Rezaiee
 
-<h1 align="center">
-  𐙚 Hi, I'm Maryam!
-</h1>
-
-<h3 align="center">
-  <code>student</code> · <code>aspiring developer</code> · <code>curious mind</code>
-</h3>
+### Aspiring Software Developer
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=170&color=0:0D1117,50:123746,100:22D3EE&text=Maryam's%20Little%20Code%20World&fontColor=E8FCFF&fontSize=30&fontAlignY=50&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:080F18,50:123344,100:22D3EE&text=MARYAM%20REZAIEE&fontColor=EAFBFF&fontSize=38&fontAlignY=50&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
-  <i>୨୧ Learning a little, creating a little, growing every day.</i>
+  <strong>LEARNING · BUILDING · IMPROVING</strong>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=500&lines=Welcome+to+my+little+corner+of+GitHub;Curious+about+code+and+technology;Learning+one+step+at+a+time+%E2%9C%A7" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=550&lines=Exploring+the+world+of+software;Learning+through+practical+projects;Building+my+developer+journey" />
 </p>
 
 ---
 
-## 🫧 A little about me
+## 01 / PROFILE
 
-Hello! I'm Maryam, a student exploring the world of programming.
+I'm a student and aspiring software developer interested in technology, software engineering, and problem-solving.
 
-I'm still learning, experimenting, and discovering what I can create with code.
+My journey is focused on understanding how applications work, developing practical skills, and turning ideas into functional projects.
 
-- 🩵 Interested in software and web development.
-- 📖 I enjoy reading code and exploring different technologies.
-- 🧩 I love research, puzzles, and learning new things.
-- 💻 I learn through practice and personal projects.
-- 🌱 My journey is just getting started!
+I believe in consistent learning, experimentation, and building a strong foundation before moving toward more advanced technologies.
+
+**Current focus:** Strengthening my web development fundamentals and gaining more practical programming experience.
 
 ---
 
-## 🩵 My learning corner
+## 02 / TECHNOLOGY
 
-I'm not an expert in all these technologies. Some are things I'm currently practicing, while others are technologies I've explored and read about.
+My experience with technologies is at different learning stages. I use this section to represent my current learning journey honestly.
 
-**Currently learning and practicing**
+**Learning and practicing**
 
 <p>
-  <img src="https://img.shields.io/badge/HTML-Learning-22D3EE?style=flat-square&labelColor=101820" />
-  <img src="https://img.shields.io/badge/CSS-Learning-22D3EE?style=flat-square&labelColor=101820" />
+  <img src="https://skillicons.dev/icons?i=html,css" height="42" />
 </p>
 
-**Exploring and getting familiar with**
+**Exploring and studying**
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-Exploring-67E8F9?style=flat-square&labelColor=101820" />
-  <img src="https://img.shields.io/badge/TypeScript-Exploring-67E8F9?style=flat-square&labelColor=101820" />
-  <img src="https://img.shields.io/badge/React-Exploring-67E8F9?style=flat-square&labelColor=101820" />
-  <img src="https://img.shields.io/badge/Next.js-Exploring-67E8F9?style=flat-square&labelColor=101820" />
-  <img src="https://img.shields.io/badge/PHP-Exploring-67E8F9?style=flat-square&labelColor=101820" />
-  <img src="https://img.shields.io/badge/Laravel-Exploring-67E8F9?style=flat-square&labelColor=101820" />
-  <img src="https://img.shields.io/badge/Dart-Exploring-67E8F9?style=flat-square&labelColor=101820" />
-  <img src="https://img.shields.io/badge/Flutter-Exploring-67E8F9?style=flat-square&labelColor=101820" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,php,laravel,dart,flutter" height="42" />
+</p>
+
+**Development tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" height="42" />
 </p>
 
 ---
 
-## 🧸 Things I'm building
+## 03 / SELECTED PROJECTS
 
-| Project | About |
+### My Developer Journey
+A repository documenting my progress, learning goals, and development activities.
+
+[View Repository →](https://github.com/maryam-rz/my-developer-journey)
+
+### HTML Learning Hub
+A structured space for HTML lessons, examples, and practical exercises.
+
+[View Repository →](https://github.com/maryam-rz/html-learning-hub)
+
+### ProStore Frontend
+An e-commerce frontend development project.
+
+[View Repository →](https://github.com/maryam-rz/ProStore_Frontend)
+
+---
+
+## 04 / DEVELOPMENT OBJECTIVES
+
+| Area | Objective |
 |---|---|
-| [My Developer Journey](https://github.com/maryam-rz/my-developer-journey) | My learning journey |
-| [HTML Learning Hub](https://github.com/maryam-rz/html-learning-hub) | HTML practice and lessons |
-| [ProStore Frontend](https://github.com/maryam-rz/ProStore_Frontend) | An e-commerce frontend project |
-
-*More little projects will find their way here.*
-
----
-
-## 🌷 My little goals
-
-- [ ] Improve my HTML and CSS skills.
-- [ ] Become more confident with JavaScript.
-- [ ] Build projects independently.
-- [ ] Learn to write better code.
-- [ ] Understand Git and GitHub more deeply.
-- [ ] Explore new technologies step by step.
+| Web Development | Strengthen HTML, CSS, and JavaScript |
+| Programming | Improve logical thinking and problem-solving |
+| Projects | Build complete, practical applications |
+| Software Tools | Become more confident with Git and GitHub |
+| Engineering | Develop clean coding and documentation habits |
 
 ---
 
-## ✧ A small reminder
+## 05 / GITHUB ACTIVITY
 
 <p align="center">
-  <b>Not perfect. Not finished. Just learning.</b>
-  <br/>
-  <i>Every expert was once a beginner.</i>
+  <img src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:22D3EE,100:0D1117&section=footer" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=maryam-rz&theme=transparent&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=EAFBFF&sideNums=EAFBFF" width="100%" />
+</p>
+
+---
+
+## 06 / PERSONAL APPROACH
+
+I value:
+
+- Continuous learning over shortcuts.
+- Understanding concepts instead of memorizing code.
+- Practical experience through projects.
+- Thoughtful problem-solving.
+- Consistency and long-term improvement.
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:22D3EE,100:0D1117" width="100%" />
 </p>
 
 <p align="center">
-  <sub>Made with curiosity & a little cyan magic 🩵</sub>
+  <strong>Building knowledge. Developing skills. Creating with purpose.</strong>
+</p>
+
+<p align="center">
+  <sub>Maryam Rezaiee · Developer Journey · 2026</sub>
 </p>
