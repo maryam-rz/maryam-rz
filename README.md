@@ -1,40 +1,72 @@
+# Hi, I'm Maryam Rezaiee 👋
 
-<div align="center">
+### Aspiring Software Developer | Learning • Building • Growing
 
-# Hi, I'm Maryam 👋
+Welcome to my GitHub profile!
 
-### Student Developer · Lifelong Learner
-
-Learning, building, and growing one project at a time.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-
-</div>
+I'm a student and aspiring software developer interested in building useful applications, exploring new technologies, and improving my programming skills through practical projects.
 
 ---
 
-## About Me
+## 💜 About Me
 
-- 🎓 Student exploring the world of software development
-- 🌱 Learning step by step and improving through practice
-- 💡 Interested in creative ideas and useful projects
-- 🎯 Focused on consistency, problem-solving, and growth
-
-## Current Focus
-
-- Building small projects and improving their quality
-- Practicing clean and readable code
-- Learning how to use Git and GitHub effectively
-
-## My GitHub Journey
-
-I believe progress comes from curiosity, practice, and patience.
-This profile is where I document my learning journey and share the projects I build along the way.
+- 🌱 Currently improving my programming skills.
+- 💻 Interested in Web Development and Application Development.
+- 🧩 I enjoy solving problems and exploring new ideas.
+- 🚀 I believe in learning by building real projects.
+- 🎯 My goal is to become a professional software developer.
 
 ---
 
-<div align="center">
+## 🛠️ Technologies & Tools
 
-*Learning today. Building for tomorrow.*
+**Currently working with:**
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
 
-</div>
+**Exploring and learning:**
+- TypeScript
+- React
+- Next.js
+- PHP
+- Laravel
+- Flutter
+- Dart
+- Tailwind CSS
+
+---
+
+## 📂 My Projects
+
+| Project | Description |
+|---|---|
+| [My Developer Journey](https://github.com/maryam-rz/my-developer-journey) | My programming learning journey |
+| [HTML Learning Hub](https://github.com/maryam-rz/html-learning-hub) | HTML lessons and practice |
+| [ProStore Frontend](https://github.com/maryam-rz/ProStore_Frontend) | E-commerce frontend project |
+
+More projects coming soon!
+
+---
+
+## 🎯 My Goals
+
+- Build practical and meaningful projects.
+- Improve my problem-solving skills.
+- Learn modern development technologies.
+- Write clean and maintainable code.
+- Contribute to open-source projects.
+- Grow as a professional developer.
+
+---
+
+## 📈 My Developer Philosophy
+
+> Learn consistently. Build creatively. Improve continuously.
+
+---
+
+### Thanks for visiting my profile! 💜
+
+**Learning today, building tomorrow.**
