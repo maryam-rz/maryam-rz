@@ -1,41 +1,36 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:101827,55:173B52,100:53658F&text=MARYAM%20REZAIEE&fontSize=42&fontColor=EAFBFF&fontAlignY=43&desc=STUDENT%20DEVELOPER%20%7C%20WEB%20DEVELOPMENT&descSize=13&descColor=B8DCE8&descAlignY=68&animation=fadeIn" width="100%" alt="Maryam Rezaiee profile banner"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=27&duration=3500&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Maryam+Rezaiee;Student+Developer;Learning+%7C+Building+%7C+Growing" alt="Animated introduction" />
 
 <br/>
 
-<a href="https://github.com/maryam-rz">
-  <img src="https://img.shields.io/badge/GitHub-maryam--rz-172B3A?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/Role-Student%20Developer-36B9C6?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Web%20Development-A6A6D8?style=flat-square"/>
+**STUDENT DEVELOPER · WEB DEVELOPMENT**
+
+[GitHub](https://github.com/maryam-rz) · [Repositories](https://github.com/maryam-rz?tab=repositories)
 
 </div>
 
-## About Me
+---
 
-Hi, I'm **Maryam** — a student developer interested in web development, software engineering, and creative technology.
+## About
 
-I enjoy exploring how things work, learning new concepts, and turning ideas into practical projects.
+I'm Maryam, a student developer interested in web development, software engineering, and problem-solving.
 
-I'm currently building my foundations in frontend development and improving through consistent practice.
+I'm currently strengthening my programming foundations, exploring new technologies, and building practical projects as part of my learning journey.
 
-## Currently Learning
+I believe in understanding the fundamentals, learning by doing, and improving one step at a time.
+
+## Technology & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="Technologies I am learning"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,react,nextjs,tailwind,git,github,vscode&theme=dark" alt="Technologies and development tools" />
 
 </div>
 
-| Area | Current Focus |
-|:--|:--|
-| HTML | Semantic structure and accessible pages |
-| CSS | Layouts, styling and responsive design |
-| JavaScript | Programming fundamentals and DOM |
-| Git & GitHub | Version control and collaboration |
+<sub>Currently learning and exploring these technologies at different stages.</sub>
 
-## Selected Projects
+## Featured Projects
 
 <table>
 <tr>
@@ -43,18 +38,18 @@ I'm currently building my foundations in frontend development and improving thro
 
 ### My Developer Journey
 
-A personal space for documenting my learning progress, discoveries, and development goals.
+A personal development journal documenting learning progress, goals, and discoveries.
 
-[Explore repository →](https://github.com/maryam-rz/my-developer-journey)
+[View repository ↗](https://github.com/maryam-rz/my-developer-journey)
 
 </td>
 <td width="50%" valign="top">
 
 ### HTML Learning Hub
 
-An organized learning resource for HTML concepts, examples, exercises, and mini projects.
+A structured collection of HTML learning materials, examples, and practical exercises.
 
-[Explore repository →](https://github.com/maryam-rz/html-learning-hub)
+[View repository ↗](https://github.com/maryam-rz/html-learning-hub)
 
 </td>
 </tr>
@@ -63,51 +58,64 @@ An organized learning resource for HTML concepts, examples, exercises, and mini 
 
 ### ProStore Frontend
 
-A frontend development project in my growing collection of practical work.
+An e-commerce frontend project focused on interface development.
 
-[Explore repository →](https://github.com/maryam-rz/ProStore_Frontend)
+[View repository ↗](https://github.com/maryam-rz/ProStore_Frontend)
 
 </td>
 <td width="50%" valign="top">
 
-### More Projects
+### ProStore Backend
 
-Explore my repositories to see what I'm learning, experimenting with, and building.
+A backend development project exploring application structure and API development.
 
-[Browse all repositories →](https://github.com/maryam-rz?tab=repositories)
+[View repository ↗](https://github.com/maryam-rz/ProStore_Backend)
 
 </td>
 </tr>
 </table>
 
-## My Development Direction
+## GitHub Contributions
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=maryam-rz&bg_color=0d1117&color=67e8f9&line=8b5cf6&point=ffffff&area=true&area_color=164e63&hide_border=true" alt="GitHub contribution activity graph"/>
+
+<br/><br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=0d1117&title_color=67e8f9&icon_color=a78bfa&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics"/>
+
+<img height="165" src="https://streak-stats.demolab.com?user=maryam-rz&theme=transparent&hide_border=true&ring=67e8f9&fire=a78bfa&currStreakLabel=67e8f9&sideLabels=c9d1d9&dates=94a3b8" alt="GitHub contribution streak"/>
+
+</div>
+
+## Current Focus
+
+- Strengthening HTML, CSS, and JavaScript foundations.
+- Improving programming logic and problem-solving.
+- Exploring modern frontend and backend technologies.
+- Building practical applications.
+- Learning professional Git and GitHub workflows.
+
+## My Approach
 
 ```text
-Frontend Foundations
-       ↓
-JavaScript & Programming Logic
-       ↓
-Modern Web Development
-       ↓
-Building Complete Applications
-       ↓
-Growing as a Software Developer
+Understand
+    ↓
+Experiment
+    ↓
+Build
+    ↓
+Improve
+    ↓
+Repeat
 ```
-
-## A Little About My Approach
-
-- Learn concepts instead of memorizing code.
-- Build practical projects while studying.
-- Keep improving code quality and organization.
-- Stay curious and experiment with new ideas.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:53658F,50:173B52,100:101827&section=footer" width="100%" alt="Profile footer"/>
-
-**Learning with curiosity. Building with purpose.**
+**LEARNING WITH PURPOSE · BUILDING WITH CURIOSITY**
 
 <sub>Maryam Rezaiee · Student Developer</sub>
 
