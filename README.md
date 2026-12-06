@@ -1,122 +1,73 @@
- <div align="center">
+# ✦ Maryam Rezaiee
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=27&duration=3500&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Maryam+Rezaiee;Student+Developer;Learning+%7C+Building+%7C+Growing" alt="Animated introduction" />
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=27&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=650&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Quicksand\&weight=600\&size=27\&duration=2800\&pause=900\&color=C084FC\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+I)'m+Maryam+%E2%9C%A8;Student+Developer+%F0%9F%8C%B7;Learning+Something+New+Every+Day;Turning+Ideas+Into+Projects+%F0%9F%92%AB" alt="Typing SVG" /> \</p>
 
-<br/>
-
-**STUDENT DEVELOPER · WEB DEVELOPMENT**
-
-[GitHub](https://github.com/maryam-rz) · [Repositories](https://github.com/maryam-rz?tab=repositories)
-
-</div>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Curious%20Mind-Student%20Developer-c084fc?style=flat-square](https://img.shields.io/badge/Curious%20Mind-Student%20Developer-c084fc?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Currently-Learning-a78bfa?style=flat-square](https://img.shields.io/badge/Currently-Learning-a78bfa?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Always-Growing-67e8f9?style=flat-square](https://img.shields.io/badge/Always-Growing-67e8f9?style=flat-square)" /> \</p>
 
 ---
 
-## About
+### 🌷 A Little About Me
 
-I'm Maryam, a student developer interested in web development, software engineering, and problem-solving.
+I'm a student developer who enjoys learning how technology works and turning new ideas into practical projects.
 
-I'm currently strengthening my programming foundations, exploring new technologies, and building practical projects as part of my learning journey.
+I believe becoming a good developer is a journey built through curiosity, consistency, creativity, and practice.
 
-I believe in understanding the fundamentals, learning by doing, and improving one step at a time.
+- 🎓 Student Developer
+- 💻 Interested in web development and software engineering
+- 🌱 Learning step by step and improving through practice
+- 🧩 Enjoy solving problems and understanding how things work
+- ✨ Building projects to turn knowledge into experience
 
-## Technology & Tools
+### 🎨 My Learning Toolkit
 
-<div align="center">
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,react,nextjs,tailwind,git,github,vscode&theme=light](https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,react,nextjs,tailwind,git,github,vscode\&theme=light)" alt="Technology icons" /> \</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,react,nextjs,tailwind,git,github,vscode&theme=dark" alt="Technologies and development tools" />
+\<p align="center">   \<sub>These are technologies I'm learning, practicing, or exploring at different stages.\</sub> \</p>
 
-</div>
+### 🪴 My Learning Garden
 
-<sub>Currently learning and exploring these technologies at different stages.</sub>
+| Area                 | My focus                               |
+| -------------------- | -------------------------------------- |
+| 🌐 Frontend          | HTML, CSS, JavaScript                  |
+| 🎨 UI Development    | Responsive layouts and Tailwind CSS    |
+| ⚙️ Backend           | PHP and Laravel                        |
+| ⚛️ Modern Frameworks | React and Next.js                      |
+| 🧠 Programming       | Logic, problem-solving, and clean code |
+| 🔧 Developer Tools   | Git, GitHub, and VS Code               |
 
-## Featured Projects
+### 🧸 What I'm Working On
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- 🌱 Strengthening my HTML, CSS, and JavaScript foundations
+- 🎨 Creating more polished and responsive interfaces
+- 🧩 Practicing JavaScript logic and interactive features
+- ⚡ Exploring modern frontend frameworks
+- 🛠️ Understanding backend development
+- 📚 Improving code organization and documentation
 
-### My Developer Journey
+### ✨ Featured Projects
 
-A personal development journal documenting learning progress, goals, and discoveries.
+\<p align="center">   \<a href="[https://github.com/maryam-rz/my-developer-journey](https://github.com/maryam-rz/my-developer-journey)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz&repo=my-developer-journey&theme=catppuccin_latte&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz\&repo=my-developer-journey\&theme=catppuccin_latte\&hide_border=true)" />   \</a>   \<a href="[https://github.com/maryam-rz/html-learning-hub](https://github.com/maryam-rz/html-learning-hub)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz&repo=html-learning-hub&theme=catppuccin_latte&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz\&repo=html-learning-hub\&theme=catppuccin_latte\&hide_border=true)" />   \</a>   \<a href="[https://github.com/maryam-rz/ProStore_Frontend](https://github.com/maryam-rz/ProStore_Frontend)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz&repo=ProStore_Frontend&theme=catppuccin_latte&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz\&repo=ProStore_Frontend\&theme=catppuccin_latte\&hide_border=true)" />   \</a>   \<a href="[https://github.com/maryam-rz/ProStore_Backend](https://github.com/maryam-rz/ProStore_Backend)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz&repo=ProStore_Backend&theme=catppuccin_latte&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz\&repo=ProStore_Backend\&theme=catppuccin_latte\&hide_border=true)" />   \</a> \</p>
 
-[View repository ↗](https://github.com/maryam-rz/my-developer-journey)
+### 🌼 My Developer Growth
 
-</td>
-<td width="50%" valign="top">
+A few things I value while learning:
 
-### HTML Learning Hub
+- **Consistency** — making progress one step at a time.
+- **Curiosity** — asking questions and exploring new ideas.
+- **Practice** — learning by building, testing, and improving.
+- **Creativity** — finding different ways to solve problems.
+- **Patience** — understanding that real progress takes time.
 
-A structured collection of HTML learning materials, examples, and practical exercises.
+### 📊 GitHub Overview
 
-[View repository ↗](https://github.com/maryam-rz/html-learning-hub)
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&theme=catppuccin_latte&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=maryam-rz\&show_icons=true\&theme=catppuccin_latte\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />   \<img height="165" src="[https://streak-stats.demolab.com?user=maryam-rz&theme=catppuccin-latte&hide_border=true](https://streak-stats.demolab.com?user=maryam-rz\&theme=catppuccin-latte\&hide_border=true)" alt="GitHub streak" /> \</p>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=maryam-rz&theme=github-compact&hide_border=true&area=true&color=c084fc&line=a78bfa&point=ea9ab2](https://github-readme-activity-graph.vercel.app/graph?username=maryam-rz\&theme=github-compact\&hide_border=true\&area=true\&color=c084fc\&line=a78bfa\&point=ea9ab2)" width="96%" alt="GitHub activity graph" /> \</p>
 
-### ProStore Frontend
+### 🌙 A Small Reminder
 
-An e-commerce frontend project focused on interface development.
+\<p align="center">   \<i>"Every expert was once a beginner who kept learning."\</i> \</p>
 
-[View repository ↗](https://github.com/maryam-rz/ProStore_Frontend)
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=2&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=gradient\&customColorList=12,20,24\&height=2\&section=footer)" width="75%" /> \</p>
 
-</td>
-<td width="50%" valign="top">
-
-### ProStore Backend
-
-A backend development project exploring application structure and API development.
-
-[View repository ↗](https://github.com/maryam-rz/ProStore_Backend)
-
-</td>
-</tr>
-</table>
-
-## GitHub Contributions
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=maryam-rz&bg_color=0d1117&color=67e8f9&line=8b5cf6&point=ffffff&area=true&area_color=164e63&hide_border=true" alt="GitHub contribution activity graph"/>
-
-<br/><br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=0d1117&title_color=67e8f9&icon_color=a78bfa&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics"/>
-
-<img height="165" src="https://streak-stats.demolab.com?user=maryam-rz&theme=transparent&hide_border=true&ring=67e8f9&fire=a78bfa&currStreakLabel=67e8f9&sideLabels=c9d1d9&dates=94a3b8" alt="GitHub contribution streak"/>
-
-</div>
-
-## Current Focus
-
-- Strengthening HTML, CSS, and JavaScript foundations.
-- Improving programming logic and problem-solving.
-- Exploring modern frontend and backend technologies.
-- Building practical applications.
-- Learning professional Git and GitHub workflows.
-
-## My Approach
-
-```text
-Understand
-    ↓
-Experiment
-    ↓
-Build
-    ↓
-Improve
-    ↓
-Repeat
-```
-
----
-
-<div align="center">
-
-**LEARNING WITH PURPOSE · BUILDING WITH CURIOSITY**
-
-<sub>Maryam Rezaiee · Student Developer</sub>
-
-</div>
+\<p align="center">   \<b>Thanks for visiting my little corner of GitHub! 🌷\</b> \</p>
