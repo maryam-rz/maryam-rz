@@ -1,120 +1,114 @@
-# Maryam Rezaiee
+ <div align="center">
 
-### Aspiring Software Developer
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:101827,55:173B52,100:53658F&text=MARYAM%20REZAIEE&fontSize=42&fontColor=EAFBFF&fontAlignY=43&desc=STUDENT%20DEVELOPER%20%7C%20WEB%20DEVELOPMENT&descSize=13&descColor=B8DCE8&descAlignY=68&animation=fadeIn" width="100%" alt="Maryam Rezaiee profile banner"/>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:080F18,50:123344,100:22D3EE&text=MARYAM%20REZAIEE&fontColor=EAFBFF&fontSize=38&fontAlignY=50&animation=fadeIn" width="100%" />
-</p>
+<br/>
 
-<p align="center">
-  <strong>LEARNING · BUILDING · IMPROVING</strong>
-</p>
+<a href="https://github.com/maryam-rz">
+  <img src="https://img.shields.io/badge/GitHub-maryam--rz-172B3A?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<img src="https://img.shields.io/badge/Role-Student%20Developer-36B9C6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Web%20Development-A6A6D8?style=flat-square"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=550&lines=Exploring+the+world+of+software;Learning+through+practical+projects;Building+my+developer+journey" />
-</p>
+</div>
 
----
+## About Me
 
-## 01 / PROFILE
+Hi, I'm **Maryam** — a student developer interested in web development, software engineering, and creative technology.
 
-I'm a student and aspiring software developer interested in technology, software engineering, and problem-solving.
+I enjoy exploring how things work, learning new concepts, and turning ideas into practical projects.
 
-My journey is focused on understanding how applications work, developing practical skills, and turning ideas into functional projects.
+I'm currently building my foundations in frontend development and improving through consistent practice.
 
-I believe in consistent learning, experimentation, and building a strong foundation before moving toward more advanced technologies.
+## Currently Learning
 
-**Current focus:** Strengthening my web development fundamentals and gaining more practical programming experience.
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="Technologies I am learning"/>
 
-## 02 / TECHNOLOGY
+</div>
 
-My experience with technologies is at different learning stages. I use this section to represent my current learning journey honestly.
+| Area | Current Focus |
+|:--|:--|
+| HTML | Semantic structure and accessible pages |
+| CSS | Layouts, styling and responsive design |
+| JavaScript | Programming fundamentals and DOM |
+| Git & GitHub | Version control and collaboration |
 
-**Learning and practicing**
+## Selected Projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css" height="42" />
-</p>
-
-**Exploring and studying**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,php,laravel,dart,flutter" height="42" />
-</p>
-
-**Development tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" height="42" />
-</p>
-
----
-
-## 03 / SELECTED PROJECTS
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### My Developer Journey
-A repository documenting my progress, learning goals, and development activities.
 
-[View Repository →](https://github.com/maryam-rz/my-developer-journey)
+A personal space for documenting my learning progress, discoveries, and development goals.
+
+[Explore repository →](https://github.com/maryam-rz/my-developer-journey)
+
+</td>
+<td width="50%" valign="top">
 
 ### HTML Learning Hub
-A structured space for HTML lessons, examples, and practical exercises.
 
-[View Repository →](https://github.com/maryam-rz/html-learning-hub)
+An organized learning resource for HTML concepts, examples, exercises, and mini projects.
+
+[Explore repository →](https://github.com/maryam-rz/html-learning-hub)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### ProStore Frontend
-An e-commerce frontend development project.
 
-[View Repository →](https://github.com/maryam-rz/ProStore_Frontend)
+A frontend development project in my growing collection of practical work.
+
+[Explore repository →](https://github.com/maryam-rz/ProStore_Frontend)
+
+</td>
+<td width="50%" valign="top">
+
+### More Projects
+
+Explore my repositories to see what I'm learning, experimenting with, and building.
+
+[Browse all repositories →](https://github.com/maryam-rz?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+## My Development Direction
+
+```text
+Frontend Foundations
+       ↓
+JavaScript & Programming Logic
+       ↓
+Modern Web Development
+       ↓
+Building Complete Applications
+       ↓
+Growing as a Software Developer
+```
+
+## A Little About My Approach
+
+- Learn concepts instead of memorizing code.
+- Build practical projects while studying.
+- Keep improving code quality and organization.
+- Stay curious and experiment with new ideas.
 
 ---
 
-## 04 / DEVELOPMENT OBJECTIVES
+<div align="center">
 
-| Area | Objective |
-|---|---|
-| Web Development | Strengthen HTML, CSS, and JavaScript |
-| Programming | Improve logical thinking and problem-solving |
-| Projects | Build complete, practical applications |
-| Software Tools | Become more confident with Git and GitHub |
-| Engineering | Develop clean coding and documentation habits |
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:53658F,50:173B52,100:101827&section=footer" width="100%" alt="Profile footer"/>
 
----
+**Learning with curiosity. Building with purpose.**
 
-## 05 / GITHUB ACTIVITY
+<sub>Maryam Rezaiee · Student Developer</sub>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=maryam-rz&theme=transparent&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=EAFBFF&sideNums=EAFBFF" width="100%" />
-</p>
-
----
-
-## 06 / PERSONAL APPROACH
-
-I value:
-
-- Continuous learning over shortcuts.
-- Understanding concepts instead of memorizing code.
-- Practical experience through projects.
-- Thoughtful problem-solving.
-- Consistency and long-term improvement.
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:22D3EE,100:0D1117" width="100%" />
-</p>
-
-<p align="center">
-  <strong>Building knowledge. Developing skills. Creating with purpose.</strong>
-</p>
-
-<p align="center">
-  <sub>Maryam Rezaiee · Developer Journey · 2026</sub>
-</p>
+</div>
