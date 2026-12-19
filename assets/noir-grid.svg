@@ -1,4 +1,4 @@
-```svg
+
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
   <defs>
     <linearGradient id="bg" x2="1" y2="1">
@@ -31,4 +31,4 @@
   <text x="48" y="315" fill="#888" font-family="monospace" font-size="10">LEARN / DESIGN / BUILD</text>
   <text x="1150" y="315" text-anchor="end" fill="#888" font-family="monospace" font-size="10">MARYAM-RZ</text>
 </svg>
-```
+
