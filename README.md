@@ -1,112 +1,111 @@
 <div align="center">
 
-<img src="./assets/grid-background.webp" width="100%" alt="Obsidian futuristic grid"/>
+<img src="./assets/noir-grid.svg" width="100%" alt="NOIR digital identity"/>
 
 <br/>
 
 # MARYAM RZ
 
-### SOFTWARE DEVELOPMENT / CREATIVE TECHNOLOGY
+**SOFTWARE DEVELOPMENT · DIGITAL CREATION**
 
-**Explore ideas. Build projects. Keep evolving.**
-
-<a href="https://github.com/maryam-rz">
-  <img src="https://img.shields.io/badge/GitHub-Profile-171717?style=flat-square&logo=github&logoColor=white" />
-</a>
-<a href="https://github.com/maryam-rz?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-Explore-343434?style=flat-square&logo=github&logoColor=white" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=maryam-rz&style=flat-square&color=555555&label=PROFILE+VIEWS" />
+`INDEPENDENT LEARNER` / `PROJECT BUILDER` / `TECH ENTHUSIAST`
 
 </div>
 
 ---
 
-## 01 — ABOUT
-
-I'm a software development learner exploring the technologies and ideas behind modern software.
-
-I enjoy learning through practical projects, experimenting with new tools, and documenting my progress along the way.
-
-- Learning web development and programming fundamentals.
-- Exploring Flutter and Dart.
-- Practicing problem-solving and clean code.
-- Building projects to turn concepts into practical experience.
-- Exploring different areas of software engineering.
-
-## 02 — TECHNOLOGIES
-
 <div align="center">
 
-### LANGUAGES & FRAMEWORKS
-
-<img src="https://skillicons.dev/icons?i=html,css,js,dart,flutter&theme=dark" alt="HTML CSS JavaScript Dart Flutter"/>
-
-### TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
+`[ 001 ]` &nbsp; IDENTITY &nbsp;&nbsp; `[ 002 ]` &nbsp; TECHNOLOGY &nbsp;&nbsp; ` [ 003 ]` &nbsp; PROJECTS
 
 </div>
 
-## 03 — FEATURED PROJECTS
+## 001 — SYSTEM PROFILE
 
-### DEVVAULT
+I explore software development through experimentation, structured learning, and practical projects.
 
-A growing knowledge library for programming concepts, technical documentation, and development resources.
+My GitHub is a working archive of what I learn, what I build, and what I aim to improve.
 
-[Explore DEVVAULT →](https://github.com/maryam-rz/DEVVAULT)
+**Current direction**
 
-### HTML LEARNING HUB
+- Web development and programming fundamentals
+- Flutter and Dart application development
+- Software design and problem-solving
+- Technical documentation and open-source collaboration
 
-A practical learning repository for HTML, CSS, JavaScript, exercises, and web development projects.
-
-[Explore HTML Learning Hub →](https://github.com/maryam-rz/html-learning-hub)
-
-### MY DEVELOPER JOURNEY
-
-A personal record of learning progress, experiments, development milestones, and contributions.
-
-[Explore My Developer Journey →](https://github.com/maryam-rz/my-developer-journey)
-
-## 04 — CURRENT FOCUS
-
-| Area | Current direction |
-|---|---|
-| Web Development | HTML, CSS, JavaScript |
-| App Development | Flutter, Dart |
-| Development Tools | Git, GitHub, VS Code |
-| Engineering | Problem-solving, documentation, clean code |
-
-## 05 — GITHUB ANALYTICS
+## 002 — TECHNICAL INTERESTS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=00000000&title_color=B7A58D&text_color=C8C8C8&icon_color=999999&rank_icon=github" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryam-rz&layout=compact&hide_border=true&bg_color=00000000&title_color=B7A58D&text_color=C8C8C8" height="165" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=maryam-rz&hide_border=true&background=00000000&ring=B7A58D&fire=999999&currStreakLabel=B7A58D&sideLabels=AAAAAA&currStreakNum=FFFFFF&sideNums=CCCCCC&dates=888888" width="90%" />
+<img src="https://skillicons.dev/icons?i=html,css,js,dart,flutter,git,github,vscode&theme=dark" alt="Technology icons"/>
 
 </div>
 
-## 06 — PRINCIPLES
+## 003 — PROJECT ARCHIVE
 
-- **Curiosity** — explore beyond what is already familiar.
-- **Consistency** — make meaningful progress through practice.
-- **Quality** — create useful and understandable projects.
-- **Collaboration** — learn from and contribute to the developer community.
-- **Growth** — improve through experimentation and feedback.
+### /01 — DEVVAULT
+
+`KNOWLEDGE / DOCUMENTATION / DEVELOPMENT`
+
+A growing library for organizing programming knowledge and technical learning resources.
+
+[OPEN PROJECT ↗](https://github.com/maryam-rz/DEVVAULT)
+
+### /02 — HTML LEARNING HUB
+
+`WEB / FUNDAMENTALS / PRACTICE`
+
+A structured environment for learning web technologies through exercises and practical projects.
+
+[OPEN PROJECT ↗](https://github.com/maryam-rz/html-learning-hub)
+
+### /03 — DEVELOPER JOURNEY
+
+`PROGRESS / EXPERIMENTS / CONTRIBUTIONS`
+
+A documented record of my development journey and learning milestones.
+
+[OPEN PROJECT ↗](https://github.com/maryam-rz/my-developer-journey)
+
+## 004 — CURRENT LAB
+
+| FIELD | DIRECTION |
+|:--|:--|
+| Web | HTML · CSS · JavaScript |
+| Applications | Flutter · Dart |
+| Workflow | Git · GitHub · VS Code |
+| Engineering | Documentation · Problem-solving |
+
+## 005 — GITHUB DATA
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=00000000&title_color=B99A78&text_color=D0D0D0&icon_color=9B8065" height="160"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryam-rz&layout=compact&hide_border=true&bg_color=00000000&title_color=B99A78&text_color=D0D0D0" height="160"/>
+
+</div>
+
+## 006 — WORKING PRINCIPLES
+
+**01 / Understand before building.**
+
+**02 / Practice before claiming expertise.**
+
+**03 / Document what matters.**
+
+**04 / Improve through feedback.**
+
+**05 / Share useful work with the community.**
 
 ---
 
 <div align="center">
 
-### THINK · CREATE · DEVELOP · REPEAT
+**END OF CURRENT BUILD**
 
-*Always learning. Always building.*
+`STATUS: LEARNING · BUILDING · EVOLVING`
 
-<img src="./assets/grid-background.webp" width="100%" alt="Obsidian grid"/>
+[EXPLORE ALL REPOSITORIES](https://github.com/maryam-rz?tab=repositories)
 
 </div>
