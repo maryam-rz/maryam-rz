@@ -1,133 +1,54 @@
-# Maryam Rezaiee
+ <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:2B211D,45:6B4F3F,100:C8A98A&text=MARYAM%20RZ&fontColor=F7F1E8&fontSize=48&fontAlignY=38&desc=Learning%20%7C%20Building%20%7C%20Growing&descAlignY=60&descSize=15" width="100%" />
+</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=30&duration=2600&pause=800&color=22D3EE&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Maryam+%E2%9C%A8;Student+Developer;Exploring+Ideas+Through+Code;Learning.+Creating.+Evolving." alt="Animated introduction" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PROFILE-STUDENT%20DEVELOPER-0D1117?style=flat-square&labelColor=0D1117&color=22D3EE" />
-  <img src="https://img.shields.io/badge/FOCUS-WEB%20DEVELOPMENT-0D1117?style=flat-square&labelColor=0D1117&color=A78BFA" />
-  <img src="https://img.shields.io/badge/MINDSET-CONTINUOUS%20LEARNING-0D1117?style=flat-square&labelColor=0D1117&color=34D399" />
-</p>
+<div align="center">
+  <h3>Software Development · Creative Thinking · Continuous Learning</h3>
+  <p>Building ideas into projects, one step at a time.</p>
+</div>
 
 ---
 
-## ◈ 01 / INTRODUCTION
+### About
 
-I'm Maryam — a student developer exploring software engineering and modern web development.
+I'm a student exploring the world of software development.
 
-I enjoy transforming ideas into interactive experiences, learning how systems work, and improving my skills through practical projects.
+I enjoy learning how things work, experimenting with new technologies, and turning ideas into practical projects.
 
-```js
-const maryam = {
-  role: "Student Developer",
-  interests: ["Web Development", "Software Engineering", "UI Design"],
-  learning: ["JavaScript", "TypeScript", "React", "Laravel"],
-  mindset: "Learn. Build. Improve. Repeat."
-};
-```
+- Currently learning **HTML, CSS, JavaScript**
+- Exploring **Flutter** and modern development tools
+- Interested in web development, software design, and problem-solving
+- Focused on learning through real projects and consistent practice
 
-## ◈ 02 / TECHNOLOGY UNIVERSE
+### Technologies & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,react,nextjs,tailwind,git,github,vscode&theme=dark" alt="Technology icons" />
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,flutter,dart,git,github,vscode&theme=light" />
+</div>
 
-<p align="center">
-  <sub>Learning · Practicing · Exploring</sub>
-</p>
+### Featured Projects
 
-## ◈ 03 / LEARNING RADAR
+| Project | Description |
+|---|---|
+| [DEVVAULT](https://github.com/maryam-rz/DEVVAULT) | A growing knowledge library for programming and development. |
+| [HTML Learning Hub](https://github.com/maryam-rz/html-learning-hub) | A collection of HTML, CSS, and JavaScript learning projects. |
+| [My Developer Journey](https://github.com/maryam-rz/my-developer-journey) | My progress, experiments, and development journey. |
 
-| Development Area | Current Direction |
-|:--|:--|
-| 01 · Frontend | HTML, CSS, JavaScript |
-| 02 · Interface Design | Responsive UI, Tailwind CSS |
-| 03 · Programming | Logic, algorithms, TypeScript |
-| 04 · Frameworks | React, Next.js |
-| 05 · Backend | PHP, Laravel |
-| 06 · Workflow | Git, GitHub, documentation |
-
-## ◈ 04 / ACTIVE LEARNING
-
-<details>
-<summary><b>01 — Frontend Laboratory</b></summary>
-
-- Building responsive layouts
-- Improving CSS structure
-- Practicing JavaScript interactions
-- Exploring modern UI patterns
-
-</details>
-
-<details>
-<summary><b>02 — Programming Workshop</b></summary>
-
-- Understanding programming fundamentals
-- Practicing problem-solving
-- Exploring TypeScript
-- Writing organized code
-
-</details>
-
-<details>
-<summary><b>03 — Full-Stack Exploration</b></summary>
-
-- Learning PHP and Laravel
-- Exploring APIs and backend architecture
-- Understanding frontend/backend communication
-
-</details>
-
-## ◈ 05 / PROJECT SHOWCASE
-
-<p align="center">
-  <a href="https://github.com/maryam-rz/my-developer-journey">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz&repo=my-developer-journey&theme=transparent&hide_border=true&title_color=22D3EE&text_color=C9D1D9&icon_color=A78BFA" />
-  </a>
-  <a href="https://github.com/maryam-rz/html-learning-hub">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz&repo=html-learning-hub&theme=transparent&hide_border=true&title_color=22D3EE&text_color=C9D1D9&icon_color=A78BFA" />
-  </a>
-  <a href="https://github.com/maryam-rz/ProStore_Frontend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz&repo=ProStore_Frontend&theme=transparent&hide_border=true&title_color=22D3EE&text_color=C9D1D9&icon_color=A78BFA" />
-  </a>
-  <a href="https://github.com/maryam-rz/ProStore_Backend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=maryam-rz&repo=ProStore_Backend&theme=transparent&hide_border=true&title_color=22D3EE&text_color=C9D1D9&icon_color=A78BFA" />
-  </a>
-</p>
-
-## ◈ 06 / GITHUB ANALYTICS
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://streak-stats.demolab.com?user=maryam-rz&theme=transparent&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=94A3B8" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=maryam-rz&bg_color=0D1117&color=22D3EE&line=A78BFA&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph" />
-</p>
-
-## ◈ 07 / DEVELOPER MINDSET
+### My Approach
 
 ```text
-01. Stay curious.
-02. Understand before memorizing.
-03. Build to learn.
-04. Improve through feedback.
-05. Keep moving forward.
+Learn → Explore → Build → Improve → Repeat
 ```
 
-## ◈ 08 / CONNECT & EXPLORE
+I believe progress comes from curiosity, consistency, and the willingness to keep improving.
 
-<p align="center">
-  <a href="https://github.com/maryam-rz">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-161B22?style=for-the-badge&logo=github&logoColor=22D3EE" />
-  </a>
-</p>
+---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+my+future%2C+one+project+at+a+time.;The+journey+is+the+achievement." alt="Animated closing message" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=F7F1E8&title_color=6B4F3F&text_color=3A2B25&icon_color=A67C5B" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryam-rz&layout=compact&hide_border=true&bg_color=F7F1E8&title_color=6B4F3F&text_color=3A2B25" height="150" />
+</div>
 
-<p align="center">
-  <sub>© Maryam Rezaie
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:2B211D,50:6B4F3F,100:C8A98A" width="100%" />
+</div>
