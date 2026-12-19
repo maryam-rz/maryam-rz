@@ -1,84 +1,138 @@
-![Obsidian Grid](./assets/grid-background.webp)
-
+```markdown
 <div align="center">
+
+<img src="./assets/grid-background.webp" width="100%" alt="Black futuristic perspective grid"/>
+
+<br/>
 
 # MARYAM RZ
 
-**SOFTWARE DEVELOPMENT · TECHNOLOGY · CREATIVE THINKING**
+### SOFTWARE DEVELOPMENT · ENGINEERING · CREATIVE TECHNOLOGY
 
-Learning with purpose. Building with curiosity.
+**Learning through building. Growing through exploration.**
 
-[GitHub](https://github.com/maryam-rz) · [Repositories](https://github.com/maryam-rz?tab=repositories)
+<br/>
+
+<a href="https://github.com/maryam-rz">
+  <img src="https://img.shields.io/badge/GitHub-Profile-111111?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/maryam-rz?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-Repositories-292929?style=flat-square&logo=github&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=maryam-rz&style=flat-square&color=555555&label=PROFILE+VIEWS" />
 
 </div>
 
-## 01 — PROFILE
+---
 
-I'm a software development learner interested in technology, creative problem-solving, and building useful digital experiences.
+## 01 / INTRODUCTION
 
-I believe in understanding the fundamentals, learning through experimentation, and improving through real projects.
+I'm a software development learner interested in understanding technology, creating practical solutions, and exploring the ideas behind modern software.
 
-- Currently exploring web development.
-- Learning Flutter and Dart.
-- Building practical projects and documentation.
+This profile is my development space — a place for projects, experiments, documentation, and continuous improvement.
+
+- Exploring web development and programming fundamentals.
+- Learning Flutter and Dart for application development.
+- Practicing clean code, documentation, and problem-solving.
+- Building projects that turn knowledge into practical experience.
 - Exploring different areas of software engineering.
 
-## 02 — TECHNOLOGY
+---
+
+## 02 / TECHNOLOGY STACK
 
 <div align="center">
 
 **LANGUAGES & FRAMEWORKS**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,dart,flutter&theme=dark" alt="HTML, CSS, JavaScript, Dart and Flutter"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,dart,flutter&theme=dark" alt="Technologies"/>
 
-**TOOLS & ENVIRONMENT**
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and VS Code"/>
+**TOOLS & DEVELOPMENT ENVIRONMENT**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development tools"/>
 
 </div>
 
-## 03 — SELECTED PROJECTS
+---
 
-### DEVVAULT
+## 03 / FEATURED PROJECTS
 
-A programming knowledge library for organizing technical documentation, learning resources, and development concepts.
+### 01 — DEVVAULT
 
-[VIEW REPOSITORY ↗](https://github.com/maryam-rz/DEVVAULT)
+**A knowledge space for developers.**
 
-### HTML LEARNING HUB
+A growing programming resource library focused on organizing technical knowledge, documentation, and learning materials.
 
-A practical collection of web development learning materials, exercises, and projects.
+[VIEW PROJECT →](https://github.com/maryam-rz/DEVVAULT)
 
-[VIEW REPOSITORY ↗](https://github.com/maryam-rz/html-learning-hub)
+### 02 — HTML LEARNING HUB
 
-### MY DEVELOPER JOURNEY
+**Learning web development through practice.**
 
-A record of my learning progress, experiments, contributions, and discoveries.
+A structured collection of HTML, CSS, JavaScript learning materials, exercises, and practical work.
 
-[VIEW REPOSITORY ↗](https://github.com/maryam-rz/my-developer-journey)
+[VIEW PROJECT →](https://github.com/maryam-rz/html-learning-hub)
 
-## 04 — GITHUB STATISTICS
+### 03 — MY DEVELOPER JOURNEY
+
+**Progress documented through real work.**
+
+A personal development repository containing learning milestones, experiments, and contributions.
+
+[VIEW PROJECT →](https://github.com/maryam-rz/my-developer-journey)
+
+---
+
+## 04 / CURRENT DIRECTION
+
+| Area | Focus |
+|---|---|
+| Web development | HTML, CSS, JavaScript |
+| App development | Flutter, Dart |
+| Developer tools | Git, GitHub, VS Code |
+| Engineering practices | Documentation, problem-solving, clean code |
+
+My focus is on developing strong fundamentals before moving into more advanced topics.
+
+---
+
+## 05 / GITHUB OVERVIEW
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=00000000&title_color=B7A58D&text_color=C5C5C5&icon_color=8B735B" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=maryam-rz&show_icons=true&hide_border=true&bg_color=00000000&title_color=B7A58D&text_color=C8C8C8&icon_color=999999&rank_icon=github" height="165" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryam-rz&layout=compact&hide_border=true&bg_color=00000000&title_color=B7A58D&text_color=C5C5C5" width="42%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maryam-rz&layout=compact&hide_border=true&bg_color=00000000&title_color=B7A58D&text_color=C8C8C8" height="165" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=maryam-rz&hide_border=true&background=00000000&ring=B7A58D&fire=999999&currStreakLabel=B7A58D&sideLabels=AAAAAA&currStreakNum=FFFFFF&sideNums=CCCCCC&dates=888888" width="90%" />
+
+</div>
+
+---
+
+## 06 / DEVELOPMENT PRINCIPLES
+
+- **Curiosity** — keep exploring beyond familiar technologies.
+- **Consistency** — make progress through regular practice.
+- **Quality** — prioritize useful, understandable projects.
+- **Collaboration** — learn from the developer community.
+- **Growth** — treat every challenge as an opportunity to improve.
+
+---
+
+<div align="center">
+
+### THINK · BUILD · EXPLORE · REPEAT
+
+*The journey is ongoing.*
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=maryam-rz&hide_border=true&background=00000000&ring=B7A58D&fire=8B735B&currStreakLabel=B7A58D&sideLabels=AFAFAF&currStreakNum=FFFFFF&sideNums=C5C5C5&dates=777777" width="85%" />
+<img src="./assets/grid-background.webp" width="100%" alt="Futuristic grid"/>
 
 </div>
-
-## 05 — DEVELOPMENT MINDSET
-
-**EXPLORE. UNDERSTAND. BUILD. REFINE.**
-
-I see every project as an opportunity to learn something new. My goal is to keep developing my skills, create meaningful work, and contribute to the developer community.
-
-<div align="center">
-
-**END OF FILE — MORE TO COME.**
-
-</div>
+```
